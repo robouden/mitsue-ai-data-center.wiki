@@ -5,9 +5,9 @@
 # Implementation Plan — Mitsue AI Data Center
 ### From Concept to Reality
 
-<p align="right">Version: v1.2 &nbsp;|&nbsp; Last modified: 2026-05-09</p>
+<p align="right">Version: v2.15 &nbsp;|&nbsp; Last modified: 2026-07-08</p>
 
-**April 2026**
+*Source: `docs/strategy/mitsue_implementation_plan.md`*
 
 ---
 
@@ -21,19 +21,21 @@ The 25-year vision remains, but the first 3 years are the make-or-break period. 
 
 ## Phase Overview
 
-| Phase | Timeframe | Focus | Estimated Budget |
+| Phase | Timeframe (operative — live Gantt) | Focus | Estimated Budget |
 |-------|-----------|-------|------------------|
-| 0. Pre-Foundation | Months 1–3 | Local trust, founding team, basic structure | ¥0–500,000 (self-funded) |
-| 1. Foundation | Months 4–9 | NPO incorporation, feasibility studies | ¥3–8 million |
-| 2. Pilot Design | Months 10–18 | Detailed engineering, partnerships, permits | ¥15–30 million |
-| 3. Pilot Build | Months 19–30 | Construction of small first stage | ¥80–200 million |
-| 4. Operation & Scale | Months 31+ | Operations, monitoring, expansion | Variable |
+| 0. Pre-Foundation | Apr–Oct 2026 | Local trust, founding team, basic structure | ¥0–500,000 (self-funded) |
+| 1. Foundation | Oct 2026 – May 2027 | NPO incorporation, feasibility studies | ¥3–8 million |
+| 2. Pilot Design | May 2027 – May 2028 | Detailed engineering, partnerships, permits | ¥15–30 million |
+| 3. Pilot Build | May 2028 – Nov 2029 | Construction of small first stage | ¥120–290 million |
+| 4. Operation & Scale | Nov 2029+ | Operations, monitoring, expansion | Variable |
 
-These ranges are realistic for rural Japan but conservative — actual costs vary widely depending on biomass equipment, fiber availability, and building condition.
+> **Schedule status (updated 2026-07-03).** The calendar above reflects the **live OpenProject Gantt**, the operative schedule. It runs later than the original April-2026 month-relative plan (P0 = M1–3, P1 = M4–9, etc.) because Phase 0 trust-building and co-founder confirmation are taking longer than the compressed first draft assumed. A formal re-baseline (EVM Baseline Rev 2, due Dec 2026) will fold this schedule into the cost baseline; until then the EVM PMB monthly curve remains Rev 1. **Phase 1 formally begins only after Gate 1 clears** (JP co-founder verbal commitment + ¥3–8M) — some Phase 1 legal/NGO prep is already running ahead of the gate as research only.
+
+These ranges are realistic for rural Japan but conservative — actual costs vary widely depending on biomass CHP and solar/EV equipment, battery storage (subject to feasibility study), fiber availability, and building condition.
 
 ---
 
-## Phase 0 — Pre-Foundation (Months 1–3)
+## Phase 0 — Pre-Foundation (Apr–Oct 2026 · orig. Months 1–3)
 
 **Goal:** Establish local trust and a small founding team before any public announcements or formal structures.
 
@@ -46,7 +48,7 @@ These ranges are realistic for rural Japan but conservative — actual costs var
 
 ### What NOT to Do in Phase 0
 - No public announcements
-- No website or social media yet
+- No social media yet
 - No press contact
 - No detailed financial commitments
 
@@ -58,7 +60,7 @@ These ranges are realistic for rural Japan but conservative — actual costs var
 
 ---
 
-## Phase 1 — Foundation (Months 4–9)
+## Phase 1 — Foundation (Oct 2026 – May 2027 · orig. Months 4–9)
 
 **Goal:** Establish the legal entity and complete feasibility studies that will enable serious funding applications.
 
@@ -85,47 +87,28 @@ There are **three relevant non-profit structures** in Japan, with different trad
 - **Strict requirements** — public donation thresholds, financial transparency
 - **Long-term goal** — apply once track record is established
 
-### 1B. Recommended Path for the Mitsue Project
-
-**Start as 一般社団法人**, plan transition to **NPO法人** after 18–24 months.
-
-### 1C. Setup Requirements (一般社団法人)
-
-- **Minimum 2 founding members** (社員)
-- **Minimum 1 director** (理事), but 3+ is strongly recommended
-- **Articles of incorporation** (定款) — drafted in Japanese, notarized
-- **Registered office address** — can be in Mitsue
-- **Registration with Legal Affairs Bureau** (法務局)
-- **Estimated cost:** ¥110,000 registration tax + ¥50,000 notary + ¥100,000–300,000 if using a 行政書士 (administrative scrivener)
-- **Setup time:** 4–8 weeks
-
-### 1D. Recommended Founding Board Composition
-- **Representative Director** (代表理事): ideally a respected Japanese co-founder
-- **Director — Technology**: Rob (or rotating role)
-- **Director — Forestry/Local**: a local forestry expert or village elder
-- **Director — Finance/Operations**: someone with NPO management experience
-- **Auditor** (監事): an independent person, ideally with accounting knowledge
-
 ### 1E. Feasibility Studies to Commission
 
 These are the **single most important documents** for unlocking serious funding. Get these right.
 
 1. **Forestry Feasibility Study** (~¥1.5–3M)
-   - Biomass yield from candidate sugi plots
+   - Native forest restoration plan and species selection for candidate sugi plots
    - Transportation costs from steep terrain
    - Native forest restoration plan and timeline
    - Carbon sequestration estimate
    - Recommended providers: forestry consultants connected to 日本林業協会 or 林野庁
 
 2. **Energy Systems Feasibility Study** (~¥2–4M)
-   - Biomass plant sizing options
-   - Biogas potential
+   - **Biomass CHP sizing (primary source)** — gasifier or CHP unit fuelled by sugi forest thinnings, providing 24/7 baseload electricity (primary output) and heat (secondary output); sizing, capex, fuel-supply logistics, and dispatch model
+   - Solar PV sizing on Koryukan rooftop and adjacent surfaces (complementary, intermittent supply)
+   - EV charging capacity sizing (2–4 stations initially, scalable), powered by the local biomass+solar system
+   - **Small-scale hydropower** from village water-supply intake points (explicitly cited in the village RE plan — Key Initiative 1; evaluate feasibility and output potential)
+   - **V2H (Vehicle-to-Home/Building)** integration — using EV stored energy in buildings during grid outages (village RE plan Basic Policy 2.2)
    - Grid connection and FIT/FIP eligibility
-   - Battery storage requirements
-   - Heat recovery opportunities
+   - Battery storage requirements (data center load + EV charging + 12–48h blackout backup; subject to feasibility study confirmation)
 
 3. **Building & Site Assessment** (~¥1–2M)
-   - Structural condition of school building
+   - Structural condition of Koryukan building
    - Seismic compliance requirements
    - Required renovations for data center use
    - Zoning and permit considerations
@@ -135,25 +118,54 @@ These are the **single most important documents** for unlocking serious funding.
    - Upgrade requirements and costs
    - Coordination with NTT / regional providers
 
+### Native Forest Restoration — Indicative Scope
+
+First-order planning figures to guide the Phase 1 forestry feasibility study. Final scope, species mix, and timeline come from that study.
+
+**Target area for sugi-to-native conversion:**
+
+| Scenario | Area (ha) | Timeframe |
+|---|---|---|
+| Phase 3 pilot | 5–10 | Years 2–4 |
+| Phase 4 expansion | 20–40 | Years 5–10 |
+| Long-term target | 50–100+ | Years 10–25 |
+
+Mitsue village has approximately 88% forest cover. The project focuses on replacing aged sugi (Cryptomeria japonica) monoculture with native broadleaf species — predominantly konara oak (Quercus serrata), kunugi oak (Quercus acutissima), and chestnut (Castanea crenata) — suited to the Yoshino-Kumano mountain climate zone.
+
+**Carbon sequestration potential:** native broadleaf forests in the Japanese mountain climate accumulate roughly 3–6 tC/ha/yr once established. A 50 ha restored stand at maturity could sequester 150–300 tCO₂/yr, supporting J-Credit certification and providing a long-term revenue stream for participating forest landowners.
+
+**J-Credit pathway:** forest carbon credits under the J-Credit scheme require a certified methodology and minimum project area. Phase 1 forestry feasibility will confirm eligibility, pre-qualification path, and coordination with the Forestry Agency (林野庁).
+
+**Data center electrical load (10–20 servers, edge compute, PUE 1.2):**
+
+| Scenario | IT load | Facility load | Annual kWh |
+|---|---|---|---|
+| Lean (10 × 300 W) | 3.0 kW | 3.6 kW | ~31,500 |
+| Baseline (15 × 500 W) | 7.5 kW | 9.0 kW | ~78,800 |
+| AI-leaning (20 × 700 W, PUE 1.3) | 14.0 kW | 18.2 kW | ~159,500 |
+
+PUE 1.2 is a realistic planning figure for the air-cooled repurposed-facility archetype (HIGHRESO's published target for similar deployments is <1.1).
+
 ### Phase 1 Deliverables
 - Legal entity registered
 - Feasibility studies completed
 - Letter of interest from Mitsue village government
+- **Coordinate with the village on its 地域脱炭素移行・再エネ推進交付金 multi-year 事業計画; position the project as the 官民連携 operating partner** (per the MoE funding ladder — village completed step 1 in Jan 2025; this is step 2)
 - Bilingual project website (basic, professional)
 - Initial advisory board formalized
 - Bank account, accounting system in place
 
 ---
 
-## Phase 2 — Pilot Design (Months 10–18)
+## Phase 2 — Pilot Design (May 2027 – May 2028 · orig. Months 10–18)
 
 **Goal:** Convert feasibility studies into detailed engineering plans, secure pilot funding, and finalize partnerships.
 
 ### Key Activities
 - Detailed engineering and architectural plans
-- Permitting (forestry, building, METI biomass licensing, FIT registration)
+- Permitting (forestry, building, electrical & fire safety for EV, FIT/FIP registration; battery storage permits if feasibility study confirms)
 - Partnership agreements with landowners (template contract)
-- Vendor selection for biomass equipment, data center hardware, IT
+- Vendor selection for solar/EV equipment, data center hardware, IT; battery storage vendor scoping deferred pending feasibility study
 - Major funding applications submitted
 - Hiring of first 2–3 part-time staff
 
@@ -162,14 +174,14 @@ These are the **single most important documents** for unlocking serious funding.
 
 ---
 
-## Phase 3 — Pilot Build (Months 19–30)
+## Phase 3 — Pilot Build (May 2028 – Nov 2029 · orig. Months 19–30)
 
 **Goal:** Build a small but real version of the project — a functioning proof of concept.
 
 ### Suggested Pilot Scope
 - **Forestry**: First 5–10 hectares of sugi harvested and replanted
-- **Energy**: Small biomass boiler + heat recovery (start with thermal, not electrical generation; cheaper and more efficient)
-- **Building**: Renovate one wing of the school for office and small server room
+- **Energy**: Biomass CHP from sugi thinnings (primary baseload electricity + heat) + complementary rooftop solar panels + EV charging stations (2–4 chargers initially, scaling with demand); battery storage to be confirmed by feasibility study
+- **Building**: Renovate one wing of the chosen Phase-1 building — the former Sugano Elementary School (Koryukan) is the leading candidate, final site confirmed in Phase 1 — for office and small server room
 - **Data center**: ~10–20 servers, edge computing focus
 - **EV charging**: 2–4 charging stations as visible village benefit
 
@@ -179,13 +191,40 @@ These are the **single most important documents** for unlocking serious funding.
 - Creates fundable success story for Phase 4 expansion
 - Lowers risk if a major component proves harder than expected
 
-> **Early visible benefits to the village.** The 25-year horizon applies to forest restoration ecology — concrete community benefits arrive much earlier. Year-by-year tangible outcomes through Phases 0–3 (school reactivation, landowner income, biomass thermal output, EV charging, data center jobs) are summarized in the "Early Benefits — Visible Within Five Years" table in the [Project Overview](Project-Overview).
+> **Early visible benefits to the village.** The 25-year horizon applies to forest restoration ecology — concrete community benefits arrive much earlier. Year-by-year tangible outcomes through Phases 0–3 (Koryukan reactivation, landowner income, EV charging, blackout resilience, data center jobs) are summarized in the "Early Benefits — Visible Within Five Years" table in the village government one-pager (`docs/governance/mitsue_village_government_onepager.md`).
 
 ---
 
-## Phase 4 — Operation & Scale (Months 31+)
+## Phase 4 — Operation & Scale (Nov 2029+ · orig. Months 31+)
 
-This is when the project transitions from "construction" to "ongoing institution." Topics for this phase include scaling forestry operations, expanding the data center, replicating in other villages, and refining the financial model. Detailed planning for this phase happens in Year 2 once Phase 1 results are in.
+This is when the project transitions from "construction" to "ongoing institution." Detailed planning happens in Year 2 once Phase 1 results are in — the figures below are illustrative operating-model targets.
+
+### Operating Revenue Ramp
+
+The revenue model is built on six streams already visible at pilot scale. A standalone one-page summary is in `docs/strategy/mitsue_revenue_model.md`.
+
+| Revenue stream | Year 1 (ops) | Year 5 | Year 10 |
+|----------------|-------------|--------|---------|
+| Data center hosting fees | Ramp up | ¥15–30M | ¥40–80M |
+| Electricity sales (FIT/FIP — biomass CHP + solar) | Ramp up | ¥5–15M | ¥10–30M |
+| EV charging fees | Ramp up | ¥1–3M | ¥3–8M |
+| Carbon credits (J-Credit) | — | ¥1–3M | ¥3–10M |
+| Forestry products (timber, lumber) | — | ¥3–8M | ¥10–20M |
+| Education / consulting (playbook) | — | ¥1–3M | ¥3–8M |
+| **Total (illustrative)** | | **¥28–67M** | **¥74–166M** |
+
+*Biomass CHP (fuelled by sugi thinnings) remains the primary energy source; solar, battery storage, and EV charging are complementary. The circular local energy economy — forest powers village — is the core of the operating model.*
+
+### Break-even and Surplus
+
+- **Operating costs by Year 5**: ~¥18–35M/yr (est. 60% of revenue)
+- **Net annual surplus by Year 5**: ¥10–32M
+- **Approximate capital payback period**: 10–18 years (depending on grant vs. loan vs. revenue-financing mix)
+- **Break-even / net-surplus year**: approximately Year 5 at base-case execution
+
+Once the project reaches net surplus, reinvested funds go first to forestry scale-up (additional ha of sugi conversion), then data-center capacity expansion, then replication support for other villages.
+
+*Phase 1 feasibility studies will replace these illustrative figures with vetted projections anchored to real survey data.*
 
 ---
 
@@ -207,9 +246,12 @@ The project should pursue **multiple funding streams in parallel**, never depend
 - **地方創生関係交付金 (Regional Revitalization Grants)** — Cabinet Office; for projects creating jobs and stemming rural depopulation. Typically ¥5–50M per project.
 - **林野庁 / Forestry Agency subsidies** — for native forest restoration, sugi conversion, forest road infrastructure
 - **NEDO grants** — New Energy and Industrial Technology Development Organization; renewable energy R&D
-- **METI green technology subsidies** — for biomass and innovative energy projects
+- **METI green technology subsidies** — for rural energy resilience and EV infrastructure
 - **Nara Prefecture rural development grants** — varies by year; check 奈良県地域創造課
 - **Mitsue village local subsidies** — small but politically meaningful
+- **Mitsue village startup subsidy program** — partial business-cost support for new enterprises; village policy targets **5 new enterprises over 5 years** to retain youth and stem depopulation. *Eligibility for NPOs to be confirmed with the village 募集要項; if restricted to for-profit entities, the NPO can incorporate subsidiary 合同会社 / GKs (forestry operations, EV/energy services) that apply separately.*
+- **森林環境譲与税 (Forest Environment Transfer Tax)** — already funding the village's ongoing forestry programme; applies to native forest restoration and sugi-to-broadleaf conversion.
+- **御杖村 地域脱炭素移行・再エネ推進交付金 (Regional Decarbonization Transition & RE Promotion Grant, via village)** — Mitsue Village completed the MoE's planning-support grant (step 1) by publishing its RE plan in January 2025, making it eligible for step 2: a **2/3 subsidy on eligible solar/battery/EV/private-wire capex, rising to 3/4** for batteries and private wire, paid **to the village** through official public-private partnership (官民連携). The project is positioned as that operating partner — the concrete, named path to closing part of the existing ¥28M–¥53M funding gap during Phases 2–3. See `docs/energy-forest/re-plan-alignment/`.
 
 **Recommendation:** Hire a **行政書士 (administrative scrivener)** experienced in grant applications. Cost: ¥200,000–500,000 per application. Worth every yen — Japanese government grant applications are notoriously demanding.
 
@@ -218,7 +260,7 @@ The project should pursue **multiple funding streams in parallel**, never depend
 - **Japan Fund for Global Environment (地球環境基金)** — environmental conservation grants
 - **Japan Foundation Global Partnerships grants** — rural revitalization, AI, green tech
 - **Toyota Foundation** — community and rural projects
-- **International foundations**: MacArthur, Rockefeller (less likely but possible given Joi Ito network)
+- **International foundations**: MacArthur, Rockefeller (stretch-tier philanthropic prospects)
 
 #### Layer 4 — Corporate Partnerships
 - **Dutch corporates in Japan**: Philips, ASML, Heineken, Royal HaskoningDHV (water expertise), Arcadis
@@ -228,11 +270,10 @@ The project should pursue **multiple funding streams in parallel**, never depend
 
 #### Layer 5 — Revenue (Phase 3+)
 - Data center hosting fees
-- Electricity sales (if FIT-registered)
-- Heat sales to greenhouses or community
+- Electricity sales (if FIT/FIP-registered) — biomass CHP and solar surplus
 - EV charging fees
 - Carbon credits (J-Credit certification)
-- Forestry products beyond biomass (timber, lumber)
+- Forestry products (timber, lumber, biomass fuel from thinnings)
 - Educational tourism / consulting (sharing the playbook)
 
 ### Realistic Funding Scenario for First 3 Years
@@ -246,11 +287,13 @@ The project should pursue **multiple funding streams in parallel**, never depend
 | Revenue | ¥0 | ¥0 | ¥3M |
 | **Total** | **¥11M** | **¥47M** | **¥134M** |
 
-These are illustrative targets, not commitments. Real numbers will depend heavily on which grants are won.
+These are illustrative targets, not commitments. Real numbers will depend heavily on which grants are won. See [Phases and Funding](Phases-and-Funding) for the full funding-stack picture (¥192M target vs. ¥0 secured to date).
 
 ---
 
 ## Return on Investment — Quantitative and Qualitative
+
+> A standalone revenue & payback summary is in `docs/strategy/mitsue_revenue_model.md`.
 
 A successful 25-year project must demonstrate clear value to multiple stakeholders. This section presents both the **qualitative benefits** (immediately demonstrable) and the **quantitative ROI framework** (with illustrative ranges; precise figures will come from Phase 1 feasibility studies).
 
@@ -261,7 +304,7 @@ A successful 25-year project must demonstrate clear value to multiple stakeholde
 - Income stream for private mountain owners through fair sugi harvesting compensation
 - Improved local resilience through distributed energy generation
 - EV charging infrastructure preparing the village for the coming transition
-- Preserved use of the closed school building as a community-anchored facility
+- Preserved use of the former Sugano Elementary School (Mitsue Taiken Koryukan) as a community-anchored facility
 - Long-term reduction in cedar pollen affecting public health
 - Visible signal that Mitsue is investing in its future — supporting in-migration and reducing depopulation pressure
 
@@ -275,7 +318,7 @@ A successful 25-year project must demonstrate clear value to multiple stakeholde
 - Open data and open methodology — measurable, transparent outcomes
 - Strong storytelling value (Dutch-Japanese, rural-tech, community-driven)
 - Alignment with Digital Garden City Nation initiative and 地方創生 priorities
-- Credible advisory bench (Joi Ito, Ray Ozzie)
+- Credible advisory bench (see [Stakeholders](Stakeholders))
 
 ### Quantitative Returns — Framework and Illustrative Ranges
 
@@ -284,34 +327,33 @@ The quantitative case rests on five revenue and savings categories. **The ranges
 | Revenue / Savings Category | Year 1 | Year 5 | Year 10 | Notes |
 |----------------------------|--------|--------|---------|-------|
 | Data center hosting fees | ¥0 | ¥15–30M | ¥40–80M | Edge computing / AI specialist workloads |
-| Electricity sales (FIT/FIP) | ¥0 | ¥5–15M | ¥10–30M | Surplus from biomass + heat recovery |
-| Heat sales (greenhouses, community) | ¥0 | ¥2–5M | ¥5–10M | Heat is more efficient than electricity |
-| EV charging fees | ¥0 | ¥1–3M | ¥3–8M | Modest but visible local revenue |
+| Electricity sales (FIT/FIP) | ¥0 | ¥5–15M | ¥10–30M | Surplus from biomass CHP and solar generation |
+| EV charging fees | ¥0 | ¥1–3M | ¥3–8M | Growing as EV fleet expands |
 | Carbon credits (J-Credit) | ¥0 | ¥1–3M | ¥3–10M | From forest restoration |
-| Forestry products (timber, lumber) | ¥0 | ¥3–8M | ¥10–20M | Beyond biomass use |
+| Forestry products (timber, lumber) | ¥0 | ¥3–8M | ¥10–20M | Beyond fuel-residue use |
 | Education / consulting | ¥0 | ¥1–3M | ¥3–8M | "Playbook" sharing |
 | **Total annual revenue (illustrative)** | **¥0** | **¥28–67M** | **¥74–166M** | |
 
 ### Cost Displacement (Comparison Baseline)
 
 - **Energy import to the village**: Mitsue residents and businesses currently import essentially 100% of their electricity. Local generation displaces approximately ¥40–60M per year of energy imports leaving the village economy.
-- **School maintenance burden**: The closed school costs the village an estimated ¥3–8M per year in basic upkeep with no return. Active use generates value from a previously stranded asset.
+- **Former Sugano school maintenance burden**: The Koryukan costs the village an estimated ¥3–8M per year in basic upkeep with no return. Active use generates value from a previously stranded asset.
 - **Forest management deficit**: Untended sugi plantations are a liability — both ecologically (pollen, biodiversity loss) and physically (landslide risk, fire risk). Active forestry management converts this liability into an asset.
 - **Rural broadband gap**: Without intervention, Mitsue's connectivity will continue to lag urban Japan. The project's fiber upgrade benefits all village users, not only the data center.
 
 ### Payback Framework
 
-- **Total capital deployed by Year 5**: ¥150–250M (Phases 1–3)
+- **Total capital deployed by Year 5**: ¥200–290M (Phases 1–3)
 - **Annual revenue by Year 5**: ¥28–67M
 - **Operating costs by Year 5**: ¥18–35M (estimated 60% of revenue)
 - **Net annual surplus by Year 5**: ¥10–32M
-- **Approximate payback period**: 8–15 years for capital recovery, depending on funding mix (grants vs. loans vs. revenue-financed)
+- **Approximate payback period**: 10–18 years for capital recovery, depending on funding mix (grants vs. loans vs. revenue-financed)
 
 **Important honest caveat**: These figures assume successful execution of all three project elements at their target scale. Phase 1 feasibility studies will sharpen these numbers significantly, and real-world performance will determine actual ROI. The numbers above should be read as a *framework* for evaluation, not a forecast.
 
 ### How This ROI Story Should Be Used
 
-- **For village government**: Lead with qualitative resident benefits, then show the cost-displacement framing (energy imports leaving the village; the school as stranded asset).
+- **For village government**: Lead with qualitative resident benefits, then show the cost-displacement framing (energy imports leaving the village; the Koryukan as stranded asset).
 - **For private funders / corporate partners**: Lead with the revenue table and payback period, supported by qualitative storytelling.
 - **For government grant applications**: Lead with SDG alignment and rural revitalization metrics (jobs created, depopulation impact, replicability), supported by the quantitative framework.
 
@@ -332,7 +374,7 @@ Different audiences need different orderings of the same underlying story. The d
 - [ ] **Forestry permits** — 伐採届出 (cutting notification) under Forest Act
 - [ ] **Land use changes** — coordination with 農業委員会 if any agricultural land involved
 - [ ] **Building conversion permits** — Building Standards Act (建築基準法)
-- [ ] **Fire and safety** — biomass plant requires 消防 approvals
+- [ ] **Fire and safety** — EV charging infrastructure requires 消防 and 電気設備 approvals
 - [ ] **Electrical equipment** — 電気事業法 compliance for power generation
 - [ ] **FIT/FIP registration** — METI process for grid feed-in
 - [ ] **Environmental impact** — depending on scale, may require 環境アセスメント
@@ -353,9 +395,10 @@ Different audiences need different orderings of the same underlying story. The d
 | Risk | Likelihood | Impact | Mitigation |
 |------|------------|--------|------------|
 | Local community resistance | Medium | High | Phase 0 trust-building before any announcements |
-| Forestry economics worse than expected | High | High | Independent feasibility study early; have alternative biomass sources ready |
-| Funding gaps between phases | Medium | High | Diversified funding, never depend on one source; phase budgets conservatively |
-| Founder dependency on Rob | Medium | High | Strong co-founders, documented processes, succession plan |
+| Forestry economics worse than expected | High | High | Independent feasibility study early; sugi thinnings feed the biomass energy system as fuel, adding value to the forestry programme |
+| Funding gaps between phases | Medium | High | Diversified funding, never depend on one source; phase budgets conservatively; Layer-1 founding capital earmarked to cover the Phase 0–1 founder stipend so early runway does not depend on unpaid time |
+| Founder dependency on Rob | Medium | High | Strong co-founders, documented processes, written succession/continuity plan; funding the Rep. Director role removes the unpaid-time dependency; **trigger: no JP co-founder verbal commitment by end of Phase 0 → Gate 1 decision is held** pending recovery assessment |
+| JP co-founder not secured | Medium | High | Active outreach; warm introductions via advisory board; Gate 1 hold trigger (see above) if unresolved by end of Phase 0 |
 | Building unsuitable for data center | Low | High | Early structural assessment in Phase 1 |
 | Fiber connectivity insufficient | Medium | Medium | Early NTT consultation; consider satellite/microwave backup |
 | Regulatory delays | High | Medium | Start permits early; build buffer into timeline |
@@ -369,7 +412,7 @@ Different audiences need different orderings of the same underlying story. The d
 2. **Schedule informal meeting** with Mitsue village mayor
 3. **Reach out to 1–2 candidate 行政書士** in Nara for initial consultations
 4. **Draft a 2-page charter** in Japanese and English
-5. **Confirm advisory commitments** from Joi Ito and Ray Ozzie in writing (even informal)
+5. **Confirm advisory commitments** from Ray Ozzie in writing (even informal)
 6. **Open a project Slack/Signal/email list** for the founding team
 
 ---
@@ -380,7 +423,7 @@ Different audiences need different orderings of the same underlying story. The d
 - **林野庁 (Forestry Agency)** website — forestry subsidies and regulations
 - **NEDO** — renewable energy grant programs
 - **The Nippon Foundation** — major funder for social initiatives
-- **METI** — biomass and FIT/FIP regulations
+- **METI** — EV charging infrastructure and FIT/FIP regulations
 - **Cabinet Office Regional Revitalization portal** (chisou.go.jp)
 
 ---
@@ -400,7 +443,7 @@ Different audiences need different orderings of the same underlying story. The d
 ### Technical
 - **Data centers depreciate fast.** Hardware is obsolete in 5–7 years. Plan for ongoing capital reinvestment, not a one-time build.
 - **Don't over-promise scale.** A "micro" data center is realistic; trying to compete with hyperscalers is not. Position it as edge computing or specialized AI workloads.
-- **Biomass emissions.** Burning wood is only "carbon neutral" if regrowth keeps pace. Get proper lifecycle accounting from day one.
+- **Biomass emissions.** Burning wood is only "carbon neutral" if regrowth keeps pace with harvest. Get proper lifecycle accounting from day one.
 
 ### Organizational
 - **NGO governance.** Boards can become dysfunctional. Set clear bylaws, term limits, and conflict-of-interest policies up front.
@@ -413,7 +456,7 @@ Different audiences need different orderings of the same underlying story. The d
 
 This plan is intentionally conservative in pace and ambitious in vision. The biggest mistake similar projects make is moving too fast publicly before securing local social license, then collapsing under the weight of expectations they cannot meet.
 
-The Mitsue Project's strength is its 25-year horizon. There is no rush in year one — there is a long, careful build of trust, structure, and capability that will determine whether year 25 looks like success or failure.
+The BIOMASS ENERGY & AI project's strength is its 25-year horizon. There is no rush in year one — there is a long, careful build of trust, structure, and capability that will determine whether year 25 looks like success or failure.
 
 **Slow is smooth. Smooth is fast.**
 
@@ -421,7 +464,6 @@ The Mitsue Project's strength is its 25-year horizon. There is no rush in year o
 
 *Rob Oudendijk — YR-Design / Safecast*
 *Mitsue, Nara Prefecture, Japan*
-*April 2026*
 
 ---
 *Mitsue AI Data Center Project — [codeberg.org/YR-Design/mitsue-ai-data-center](https://codeberg.org/YR-Design/mitsue-ai-data-center)*
