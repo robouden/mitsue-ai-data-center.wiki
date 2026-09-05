@@ -4,7 +4,9 @@
 
 # Stakeholders & Relations — Mitsue Project
 
-<p align="right">Version: v1.2 &nbsp;|&nbsp; Last modified: 2026-05-09</p>
+<p align="right">Version: v1.5 &nbsp;|&nbsp; Last modified: 2026-09-05</p>
+
+*Personal contact details (phone/email) are kept in the private repository's People Register, not published here.*
 
 ---
 
@@ -22,18 +24,22 @@
 ### Advisors
 | Name | Role |
 | --- | --- |
-| Joi Ito | Former MIT Media Lab Director; AI policy advisor to Japanese government; member of METI AI Strategy Council & Digital Agency advisory bodies; deep connections across Japanese tech, government, and philanthropy circles; confirmed May 5 2026 |
 | Ray Ozzie | Creator of Lotus Notes; former Microsoft CSA; confirmed May 5 2026 |
+| Takuo Dome (堂目卓生) | Specially Appointed Professor, Osaka University; Representative Director, いのち会議 |
+| Henry Takata (高田誠一) | Representative Director, SynTech Japan; biomass CHP & business-development advisor |
+| Evin Zoet / Yoshiko Zoet-Suzuki | Co-Representative Directors, Transom |
+| Legal advisors (pro bono) | Linklaters Tokyo, TMI Associates — entity-structure guidance |
+| *Joi Ito* | *Advisory relationship paused (June 2026); not currently active* |
 
 ### Local Stakeholders
 | Name | Role |
 | --- | --- |
-| Mitsue Village Mayor | Primary government contact |
-| Mitsue Village Vice Mayor | Initial informal contact (met late 2025) |
-| 自治会 Leaders (Sugano + hamlets) | Community associations; trust-building target |
-| Private Mountain Landowners | Sugi forest owners; harvesting partnership targets |
-| Local Forestry Group | Early consultation partner (met early 2026) |
-| Mitsue Elementary School | Closed building; central project asset |
+| Mitsue Village Mayor | Primary government contact; formal meeting in preparation |
+| Mitsue Village Vice Mayor | Informal contact since late 2025; most-informed village ally |
+| Mitsue Village Forest Cooperative (御杖村森林組合) | Local forestry partner; met from 2026 |
+| Private Mountain Landowners | Sugi forest owners; harvesting/reforestation partnership targets |
+| more trees | Reforestation NGO partner; harvest-funds-replant split agreed in principle |
+| Mitsue Taiken Koryukan (former Sugano Elementary School) | Leading candidate site; final site confirmed in Phase 1 |
 
 ### Government — Local & Regional
 | Name | Role |
@@ -50,7 +56,7 @@
 | 林野庁 (Forestry Agency) | Forestry subsidies; reforestation grants | 伐採届出 (cutting notification); Forest Act compliance | Critical for biomass feedstock legality |
 | Cabinet Office (内閣府) | 地方創生 regional revitalization grants (¥5–50M) | — | Digital Garden City Nation Initiative policy driver |
 | 総務省 (MIC — Ministry of Internal Affairs) | Rural broadband subsidies; data center regional grants | Telecom regulation; municipal digital policy | Funds rural fiber; connected to Digital Garden City strategy |
-| デジタル庁 (Digital Agency) | Digital transformation grants for rural areas | Digital infrastructure standards | Joi Ito has advisory connections here; aligned with project's rural digital mission |
+| デジタル庁 (Digital Agency) | Digital transformation grants for rural areas | Digital infrastructure standards | Aligned with project's rural digital mission |
 | 環境省 (Ministry of Environment) | Carbon credit support | J-Credit certification; environmental impact assessment (環境アセスメント) | Governs J-Credit scheme for forest carbon offsets |
 | JST (Japan Science and Technology Agency) | R&D grants for green tech & AI | — | Potential Phase 2–3 R&D co-funding |
 | 農業委員会 (Agricultural Commission) | — | Land use permits if agricultural land involved | Local body; Nara Prefecture jurisdiction |
@@ -67,8 +73,8 @@
 | Nippon Foundation (日本財団) | Primary | Social challenge grants; Asia's largest grantmaker |
 | Japan Fund for Global Environment | Primary | Environmental conservation grants |
 | Toyota Foundation | Secondary | Community & rural projects |
-| MacArthur Foundation | Stretch | Through Joi Ito network |
-| Rockefeller Foundation | Stretch | Through Joi Ito network |
+| MacArthur Foundation | Stretch | Stretch-tier philanthropic prospect |
+| Rockefeller Foundation | Stretch | Stretch-tier philanthropic prospect |
 
 ### Japanese Corporates (potential partners)
 | Name | Angle |
@@ -108,8 +114,9 @@ flowchart LR
     COFOUND["👤 Japanese Co-founder\n(TBD — Priority)"]
 
     subgraph Advisors["Advisors & Diplomacy"]
-        JOI["👤 Joi Ito\nAI Policy"]
         RAY["👤 Ray Ozzie"]
+        DOME["👤 Takuo Dome"]
+        LEGAL["⚖️ Pro bono legal\n(Linklaters/TMI)"]
         NL["🇳🇱 Kingdom of Netherlands"]
     end
 
@@ -119,8 +126,9 @@ flowchart LR
         VMAYOR["👤 Vice Mayor"]
         JICHIKAI["👥 自治会 Leaders"]
         LANDOWNERS["👥 Landowners"]
-        FORESTRY["👥 Local Forestry"]
-        SCHOOL["🏫 Mitsue Elementary\n(closed school)"]
+        FORESTRY["👥 Forest Cooperative"]
+        MORETREES["🌳 more trees NGO"]
+        SCHOOL["🏫 Mitsue Taiken Koryukan\n(former Sugano school)"]
     end
 
     subgraph National["National Government"]
@@ -158,14 +166,16 @@ flowchart LR
     COFOUND --> PROJ
     SAFECAST -->|"inspires open data model"| PROJ
 
-    JOI -.->|"advises"| PROJ
     RAY -.->|"advises"| PROJ
-    VILLAGE -->|"approval + school"| PROJ
+    DOME -.->|"advises"| PROJ
+    LEGAL -.->|"pro bono counsel"| PROJ
+    VILLAGE -->|"approval + site"| PROJ
     MAYOR --> VILLAGE
     VMAYOR --> MAYOR
     JICHIKAI -->|"community support"| PROJ
     LANDOWNERS -->|"harvest partnership"| PROJ
     FORESTRY -->|"forestry cooperation"| PROJ
+    MORETREES -->|"harvest-funds-replant"| PROJ
     SCHOOL -->|"repurposed as hub"| PROJ
 
     METI -->|"subsidies & licensing"| PROJ

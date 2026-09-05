@@ -4,9 +4,11 @@
 
 # Phases & Funding Flowchart — Mitsue Project
 
-<p align="right">Version: v1.2 &nbsp;|&nbsp; Last modified: 2026-05-09</p>
+<p align="right">Version: v3.0 &nbsp;|&nbsp; Last modified: 2026-08-14</p>
 
-*Derived from `mitsue_implementation_plan.md` — May 2026*
+*Derived from `mitsue_phases_funding_flowchart.md` — v3.0, Aug 2026*
+
+> **Nothing is secured yet.** Target/pipeline funding stack (Baseline Rev 1): **¥192M** across five layers vs. a **¥220M** project budget baseline (BAC) plus ¥25M management reserve (¥245M total) — **¥0 raised or committed to date** in any layer, including founder capital. Figures below are planning targets.
 
 ---
 
@@ -29,7 +31,7 @@ flowchart LR
 
     G1{{"Gate 1<br/>¥3–8M"}}
     G2{{"Gate 2<br/>¥30–50M"}}
-    G3{{"Gate 3<br/>¥80–200M"}}
+    G3{{"Gate 3<br/>¥120–290M"}}
     G4{{"Gate 4<br/>Revenue<br/>online?"}}
 
     H1["Hold &amp; Re-pitch"]
@@ -76,7 +78,7 @@ flowchart LR
 flowchart TB
     P0["Phase 0<br/>Pre-Foundation"] --> G1{{"Gate 1<br/>¥3–8M"}}
     G1 --> P1["Phase 1<br/>Foundation"] --> G2{{"Gate 2<br/>¥30–50M"}}
-    G2 --> P2["Phase 2<br/>Pilot Design"] --> G3{{"Gate 3<br/>¥80–200M"}}
+    G2 --> P2["Phase 2<br/>Pilot Design"] --> G3{{"Gate 3<br/>¥120–290M"}}
     G3 --> P3["Phase 3<br/>Pilot Build"] --> G4{{"Gate 4<br/>Revenue"}}
     G4 --> P4["Phase 4<br/>Operate &amp; Scale"]
 
@@ -140,8 +142,8 @@ flowchart TB
 |-------|--------|-------|-------------------|--------------|
 | 0. Pre-Foundation | 1–3 | Local trust, founding team, draft charter | ¥0–0.5M (self-funded) | Gate 1: ¥3–8M |
 | 1. Foundation | 4–9 | Legal entity, feasibility studies, advisors | ¥3–8M | Gate 2: ¥30–50M |
-| 2. Pilot Design | 10–18 | Engineering, partnerships, permits | ¥15–30M | Gate 3: ¥80–200M |
-| 3. Pilot Build | 19–30 | First-stage construction, commissioning | ¥80–200M | Gate 4: Revenue online |
+| 2. Pilot Design | 10–18 | Engineering, partnerships, permits | ¥15–30M | Gate 3: ¥120–290M |
+| 3. Pilot Build | 19–30 | First-stage construction, commissioning | ¥120–290M | Gate 4: Revenue online |
 | 4. Operation & Scale | 31+ | Operations, monitoring, replication | Variable | — |
 
 ---
